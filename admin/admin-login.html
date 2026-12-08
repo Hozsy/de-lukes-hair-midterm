@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login | De-Luke-s Hair</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">De-Luke-s Hair</a>
+        </nav>
+    </header>
+
+    <main class="admin-login-section">
+
+        <div class="auth-container">
+
+            <div class="auth-heading">
+                <h1>Admin Login</h1>
+                <p>Sign in to access the admin dashboard.</p>
+            </div>
+
+            <form id="adminLoginForm" class="auth-form">
+
+                <div class="form-group">
+                    <label for="adminEmail">Email Address</label>
+                    <input
+                        type="email"
+                        id="adminEmail"
+                        placeholder="Enter your admin email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="adminPassword">Password</label>
+                    <input
+                        type="password"
+                        id="adminPassword"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <p id="adminLoginMessage"></p>
+
+                <button type="submit" class="primary-button">
+                    Login as Admin
+                </button>
+
+            </form>
+
+            <p class="auth-switch">
+                <a href="../index.html">Back to Homepage</a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 De-Luke-s Hair. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+
+</body>
+</html>

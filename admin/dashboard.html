@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | De-Luke-s Hair</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">De-Luke-s Hair</a>
+
+            <ul class="nav-links">
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="appointments.html">Appointments</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="stylists.html">Stylists</a></li>
+            </ul>
+
+            <a href="#" id="adminLogoutLink" class="primary-button">
+                Logout
+            </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="admin-welcome">
+            <div>
+                <p class="section-subtitle">ADMIN PANEL</p>
+                <h1>Dashboard</h1>
+                <p>Welcome back! Here's an overview of your salon appointments.</p>
+            </div>
+        </section>
+
+        <section class="admin-dashboard">
+
+            <div class="dashboard-heading">
+                <h2>Overview</h2>
+                <p>Appointment Summary</p>
+            </div>
+
+            <div class="dashboard-cards">
+
+                <div class="dashboard-card">
+                    <p>Total Appointments</p>
+                    <h3 id="totalAppointments">0</h3>
+                </div>
+
+                <div class="dashboard-card">
+                    <p>Pending</p>
+                    <h3 id="pendingAppointments">0</h3>
+                </div>
+
+                <div class="dashboard-card">
+                    <p>Confirmed</p>
+                    <h3 id="confirmedAppointments">0</h3>
+                </div>
+
+                <div class="dashboard-card">
+                    <p>Cancelled</p>
+                    <h3 id="cancelledAppointments">0</h3>
+                </div>
+
+            </div>
+
+            <div class="recent-appointments">
+                <h2>Recent Appointments</h2>
+                <p>Latest customer booking requests</p>
+
+                <div id="recentAppointmentsList">
+                    <p>No appointments yet.</p>
+                </div>
+
+                <a href="appointments.html" class="secondary-button">
+                    View All Appointments
+                </a>
+            </div>
+
+            <div class="dashboard-actions">
+                <h2>Quick Actions</h2>
+
+                <div class="admin-action-links">
+                    <a href="appointments.html" class="admin-action-card">
+                        <h3>Manage Appointments</h3>
+                        <p>Review and update customer booking requests.</p>
+                    </a>
+
+                    <a href="services.html" class="admin-action-card">
+                        <h3>Manage Services</h3>
+                        <p>Add, edit, and update salon services.</p>
+                    </a>
+
+                    <a href="stylists.html" class="admin-action-card">
+                        <h3>Manage Stylists</h3>
+                        <p>Manage your salon's stylist information.</p>
+                    </a>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 De-Luke-s Hair. All Rights Reserved.</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+
+</body>
+</html>

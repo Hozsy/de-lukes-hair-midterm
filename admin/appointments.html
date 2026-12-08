@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Appointments | De-Luke-s Hair</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">De-Luke-s Hair</a>
+
+            <ul class="nav-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="appointments.html" class="active">Appointments</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="stylists.html">Stylists</a></li>
+            </ul>
+
+            <a href="#" id="adminLogoutLink" class="primary-button">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="admin-welcome">
+            <p class="section-subtitle">ADMIN PANEL</p>
+            <h1>Manage Appointments</h1>
+            <p>Review and manage customer booking requests.</p>
+        </section>
+
+        <section class="admin-dashboard">
+
+            <div class="dashboard-heading">
+                <h2>Customer Bookings</h2>
+                <p>Review appointment details and update their status.</p>
+            </div>
+
+            <div class="appointment-filter">
+                <label for="appointmentFilter">Filter by Status:</label>
+
+                <div class="appointment-controls">
+
+                    <input
+                        type="text"
+                        id="appointmentSearch"
+                        placeholder="Search customer name..."
+                    >
+
+                    <select id="appointmentFilter">
+                        <option value="All">All Appointments</option>
+                        <option value="Pending">Pending</option>
+                        <option value="Confirmed">Confirmed</option>
+                        <option value="Rejected">Rejected</option>
+                        <option value="Cancelled">Cancelled</option>
+                    </select>
+
+                    <select id="appointmentSort">
+                        <option value="newest">Newest First</option>
+                        <option value="oldest">Oldest First</option>
+                        <option value="date">Appointment Date (Earliest First)</option>
+                    </select>
+                </div>
+            </div>
+            </div>
+
+            <div class="appointments-list" id="adminAppointmentsList">
+                <!-- Appointment records will appear here -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 De-Luke-s Hair. All Rights Reserved.</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+
+</body>
+</html>

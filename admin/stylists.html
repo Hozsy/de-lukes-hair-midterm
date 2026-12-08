@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Stylists | De-Luke-s Hair</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">De-Luke-s Hair</a>
+
+            <ul class="nav-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="appointments.html">Appointments</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="stylists.html" class="active">Stylists</a></li>
+            </ul>
+
+            <a href="#" id="adminLogoutLink" class="primary-button">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="admin-welcome">
+            <p class="section-subtitle">ADMIN PANEL</p>
+            <h1>Manage Stylists</h1>
+            <p>Add, update, and manage your salon's stylist information.</p>
+        </section>
+
+        <section class="admin-dashboard">
+
+            <div class="dashboard-heading">
+                <h2>Stylist Management</h2>
+                <p>Manage your salon team and their availability.</p>
+            </div>
+
+            <div class="stylist-management">
+
+                <div class="stylist-form-container">
+
+                    <h3 id="stylistFormTitle">Add New Stylist</h3>
+
+                    <form id="adminStylistForm">
+
+                        <input type="hidden" id="stylistId">
+
+                        <div class="form-group">
+                            <label for="stylistName">Full Name</label>
+                            <input type="text" id="stylistName"
+                                placeholder="Enter stylist name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="stylistSpecialty">Specialty</label>
+                            <input type="text" id="stylistSpecialty"
+                                placeholder="Enter specialty" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="stylistDescription">Description</label>
+                            <textarea id="stylistDescription"
+                                placeholder="Enter stylist description"
+                                rows="4"></textarea>
+                        </div>
+
+                        <button type="submit" class="primary-button"
+                            id="stylistSubmitButton">
+                            Add Stylist
+                        </button>
+
+                        <button type="button" class="secondary-button"
+                            id="cancelStylistEdit" style="display: none;">
+                            Cancel Edit
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <div class="stylist-list-container">
+
+                    <h3>Existing Stylists</h3>
+
+                    <div id="adminStylistsList">
+                        <!-- Stylist records will appear here -->
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 De-Luke-s Hair. All Rights Reserved.</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+
+</body>
+</html>

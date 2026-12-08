@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book an Appointment | De-Luke-s Hair</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">De-Luke-s Hair</a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="stylists.html">Stylists</a></li>
+                <li><a href="my-appointments.html">My Appointments</a></li>
+            </ul>
+
+            <a href="my-appointments.html" class="nav-button">My Account</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <p class="subtitle">RESERVE YOUR VISIT</p>
+            <h1>Book an Appointment</h1>
+            <p>Choose your preferred service, stylist, and schedule.</p>
+        </section>
+
+        <section class="booking-section">
+
+            <div class="booking-heading">
+                <p class="subtitle">MAKE A RESERVATION</p>
+                <h2>Appointment Details</h2>
+                <p>Please complete the form below to submit your booking request.</p>
+            </div>
+
+            <form class="booking-form" id="bookingForm">
+
+                <div class="form-group">
+                    <label for="customerName">Full Name</label>
+                    <input
+                        type="text"
+                        id="customerName"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="customerEmail">Email Address</label>
+                    <input
+                        type="email"
+                        id="customerEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Select Service</label>
+                    <select id="service" required>
+                        <option value="">Choose a service</option>
+                        <option value="Haircut">Haircut</option>
+                        <option value="Hair Coloring">Hair Coloring</option>
+                        <option value="Hair Treatment">Hair Treatment</option>
+                        <option value="Hair Styling">Hair Styling</option>
+                        <option value="Hair Perm">Hair Perm</option>
+                        <option value="Hair Spa">Hair Spa</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="stylist">Preferred Stylist</label>
+                        <select id="stylist" name="stylist" required>
+                        <option value="">Select a stylist</option>
+                        </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="appointmentDate">Appointment Date</label>
+                    <input
+                        type="date"
+                        id="appointmentDate"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="appointmentTime">Preferred Time</label>
+                    <select id="appointmentTime" name="appointmentTime" required>
+                        <option value="">Select a time</option>
+                        <option value="9:00 AM">9:00 AM</option>
+                        <option value="10:00 AM">10:00 AM</option>
+                        <option value="11:00 AM">11:00 AM</option>
+                        <option value="1:00 PM">1:00 PM</option>
+                        <option value="2:00 PM">2:00 PM</option>
+                        <option value="3:00 PM">3:00 PM</option>
+                        <option value="4:00 PM">4:00 PM</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Additional Notes (Optional)</label>
+                    <textarea
+                        id="notes"
+                        rows="4"
+                        placeholder="Enter any additional requests..."
+                    ></textarea>
+                </div>
+
+                <!-- BOOKING SUMMARY -->
+                <div class="booking-summary" id="bookingSummary">
+                    <h3>Booking Summary</h3>
+                    <p>Select a service to view its details.</p>
+                </div>
+
+                <button type="submit" class="primary-button">
+                    Submit Booking Request
+                </button>
+
+                <p class="booking-notice">
+                    Your appointment request will be marked as Pending
+                    until reviewed by the salon administrator.
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 De-Luke-s Hair. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+
+</body>
+</html>
